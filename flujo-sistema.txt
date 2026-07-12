@@ -1,0 +1,11 @@
+Paso 1: Un ciudadano ingresa a la plataforma y crea una nueva causa. Escribe título, descripción y objetivo.
+
+Paso 2: La causa se guarda en la base de datos y queda visible para toda la comunidad.
+
+Paso 3: Otros ciudadanos pueden entrar y registrar su apoyo a la causa con nombre y fecha.
+
+Paso 4: El sistema cuenta automáticamente los apoyos recibidos por cada causa.
+
+Paso 5: Cuando se alcanza el mínimo de apoyos, el sistema genera un documento PDF formal con la petición y la lista de apoyos.
+
+Paso 6: El PDF se puede descargar y compartir para presentarlo ante autoridades o instituciones.

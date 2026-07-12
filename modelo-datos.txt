@@ -1,0 +1,15 @@
+A. Entidad: Causa
+Campos:
+- id: Identificador único de la causa
+- titulo: Nombre de la causa o petición
+- descripcion: Explicación de la problemática y lo que se solicita
+- fecha: Fecha de creación de la causa
+Uso: Sirve para almacenar la información principal de cada petición que se crea en la plataforma.
+
+B. Entidad: Apoyo
+Campos:
+- id: Identificador único del apoyo
+- causa_id: Identificador de la causa a la que se apoya. Relaciona con la tabla Causa
+- nombre: Nombre de la persona que apoya
+- fecha: Fecha en la que se registró el apoyo
+Uso: Sirve para registrar quiénes apoyan cada causa y llevar el conteo total de apoyos.
