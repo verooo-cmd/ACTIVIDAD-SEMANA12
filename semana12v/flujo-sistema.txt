@@ -1,4 +1,4 @@
-Paso 1: Un ciudadano ingresa a la plataforma y crea una nueva causa. Escribe título, descripción y objetivo.
+Paso 1: Un ciudadano ingresa a la plataforma y crea una nueva causa, procede a escribir el título, la descripción y objetivo.
 
 Paso 2: La causa se guarda en la base de datos y queda visible para toda la comunidad.
 
