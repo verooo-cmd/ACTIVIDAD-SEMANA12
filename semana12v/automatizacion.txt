@@ -1,9 +1,10 @@
-Evento: nuevo mensaje recibido en el canal de soporte
+Evento: nuevo mensaje recibido en el canal de soporte.
 
 Mensaje: "Nuevo mensaje en el canal de soporte"
 
 
 Información que NO debe enviarse por seguridad:
+
 - Cédulas o números de identificación
 - Teléfonos
 - Direcciones exactas
